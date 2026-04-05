@@ -1,6 +1,6 @@
 # Hi there, I'm Nitesh Prajapat! 👋  
 
-🌱 I’m currently learning **Cryptography, CyberSecurity, PHP**  
+🌱 I’m currently learning **Software Development with Gen. AI, CyberSecurity, PHP**  
 📩 How to reach me: [niteshprajapat598@gmail.com](mailto:niteshprajapat598@gmail.com)  
 📄 All about me: [_nitu-PORTFOLIO_](#)  
 ⚡ Fun fact: **I think I'm a Veteran 😆**  
